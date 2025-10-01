@@ -1,4 +1,4 @@
-## CV JOB MATCHER USING gEMINI-2.5-flash (personal project)
+## CV JOB MATCHER USING gemini-2.5-flash (personal project)
 A simple web application based on **Streamlit** to analyze and provide a match score between Job Requirements and job seekers' CV/Resume files. The analysis is performed intelligently using Google's **Gemini 2.5 Flash API** model.
 
 ## Key Features
